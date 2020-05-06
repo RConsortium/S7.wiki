@@ -2,7 +2,7 @@
 
 This is the collaboration space for Object-oriented Programming Working Group, which is developing a specification for a unified object-oriented programming system in R. The working group is sponsored by the R Consortium and its members include representatives from R Core, the Tidyverse, R-Ladies, ROpenSci and the R Consortium.
 
-Currently we are working on the [Requirements](requirements) for the new system.
+Currently we are working on the [requirements](Requirements) for the new system.
 
 ## Objectives
 
